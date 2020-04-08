@@ -20,3 +20,4 @@ Yatta provides following functions and modules as part of the standard library.
 * JSON - JSON parser and generator functions
 * STM - Software Transactional Memory
 * Tuple - helper functions for analyzing/manipulating tuples
+* [[http\Client]] - simple HTTP client
