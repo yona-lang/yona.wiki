@@ -5,9 +5,14 @@ Yatta provides following functions and modules as part of the standard library.
 * `sleep <milis>` - Suspends computation by `<milis>` miliseconds
 * `async <0-arg lambda>` - Executes the lambda asynchronously
 * `identity <value>` - Returns the value provided to it as an argument, without any modification
-* `to_string <value>` - Converts any value to its string representation
+* `str <value>` - Converts any value to its string representation
+* `int <value>` - Converts any number to to int
+* `float <value>` - Converts any value to float
 * `system <seq of args>` - Executes a system command, arguments can be passed as additional elements of the sequence
 * `eval <string>` - Dynamically evaluates the string as a Yatta expression
+* `never` - Function that is never completed
+* `read` - Reads a single character from standard input
+* `readln` - Reads a line from the standard input
 
 # Modules
 * Types - contains functions for checking a type of a value
@@ -21,3 +26,4 @@ Yatta provides following functions and modules as part of the standard library.
 * STM - Software Transactional Memory
 * Tuple - helper functions for analyzing/manipulating tuples
 * [[http\Client]] - simple HTTP client
+* [[http\Server]] - simple HTTP server
