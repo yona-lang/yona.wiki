@@ -27,3 +27,5 @@ Yatta provides following functions and modules as part of the standard library.
 * Tuple - helper functions for analyzing/manipulating tuples
 * [[http\Client]] - simple HTTP client
 * [[http\Server]] - simple HTTP server
+* Java - Java interop functions
+* java\Types - Java types conversions
